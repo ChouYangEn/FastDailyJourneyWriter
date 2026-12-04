@@ -36,7 +36,7 @@ PR 裡請順便說一句：**這個題組是給誰、在什麼情況下用的。
 需要 Python 3.11 以上，其他什麼都不用裝。
 
 ```bash
-git clone https://github.com/ChouYangEn0401/FastDailyJourneyWriter.git
+git clone https://github.com/ChouYangEn/FastDailyJourneyWriter.git
 cd FastDailyJourneyWriter
 python3.11 -m venv .venv          # Windows: py -3.11 -m venv .venv
 source .venv/bin/activate         # Windows: .venv\Scripts\activate

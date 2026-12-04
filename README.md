@@ -62,7 +62,7 @@
 ### Windows
 
 ```powershell
-git clone https://github.com/ChouYangEn0401/FastDailyJourneyWriter.git
+git clone https://github.com/ChouYangEn/FastDailyJourneyWriter.git
 cd FastDailyJourneyWriter
 
 py -3.11 -m venv .venv
@@ -77,7 +77,7 @@ python run.py
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/ChouYangEn0401/FastDailyJourneyWriter.git
+git clone https://github.com/ChouYangEn/FastDailyJourneyWriter.git
 cd FastDailyJourneyWriter
 
 python3.11 -m venv .venv

@@ -21,7 +21,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ChouYangEn0401/FastDailyJourneyWriter"
+Homepage = "https://github.com/ChouYangEn/FastDailyJourneyWriter"
 
 # The app is run from a checkout (``python run.py``), not installed. Listing the
 # package explicitly keeps setuptools from trying to auto-discover one from the
